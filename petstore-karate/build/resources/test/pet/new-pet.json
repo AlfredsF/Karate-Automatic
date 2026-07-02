@@ -1,0 +1,7 @@
+{
+  "name": "Doggie",
+  "photoUrls": [
+    "https://example.com/dog.jpg"
+  ],
+  "status": "available"
+}
